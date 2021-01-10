@@ -1,4 +1,4 @@
-# Coffaine - Microservicio de ventas
+# Coffaine - Microservicio de Productos
 
 ## El nivel de acabado al que se presentan
 
