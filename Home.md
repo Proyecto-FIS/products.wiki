@@ -136,14 +136,14 @@ En una reunión de seguimiento comentamos este tema y nos indicó que con tener 
 
 Hemos usado la aplicación web de Clockify para tomar nota de las horas de esfuerzo dedicadas por cada uno.
 
-### Andrés Martínez García
+### Lorenzo Rondán Domínguez
 
-Se puede observar el reporte aquí: https://clockify.me/shared/5ff9ffe565e16a4b90d1ed40
+Se puede observar el reporte aquí: https://clockify.me/shared/5ffe279e65e16a4b90d1ee1a
 
-Y un detalle de las actividades realizadas aquí: https://clockify.me/shared/5ffa00e9d0277a42967cb29a
+Y un detalle de las actividades realizadas aquí: https://clockify.me/shared/5ffe27ce2b5fb641a81cf679
 
-### Antonio Martínez Rojas
+### Andrés Pérez Domínguez
 
-Se puede observar el reporte aquí: https://clockify.me/shared/5ffa005ed0277a42967cb299
+Se puede observar el reporte aquí: 
 
-Y un detalle de las actividades realizadas aquí: https://clockify.me/shared/5ffa0167d0277a42967cb29b
+Y un detalle de las actividades realizadas aquí: 
