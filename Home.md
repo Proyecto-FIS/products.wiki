@@ -10,7 +10,7 @@ Nivel hasta 10 puntos
 
 1. **El backend debe ser una API REST tal como se ha visto en clase implementando al menos los métodos GET, POST, PUT y DELETE y devolviendo un conjunto de códigos de estado adecuado.**
 
-Al entrar en http://coffaine-sales.herokuapp.com/api-docs, se puede observar la definición del API REST con los métodos GET, POST, PUT y DELETE implementados en los recursos en los que tiene sentido implemntarlos. Se pueden observar también los códigos de estado devueltos por estos métodos y las razones por las que se devuelven.
+Al entrar en https://coffaine-products.herokuapp.com/api-docs , se puede observar la definición del API REST con los métodos GET, POST, PUT y DELETE implementados en los recursos en los que tiene sentido implemntarlos. Se pueden observar también los códigos de estado devueltos por estos métodos y las razones por las que se devuelven.
 
 2. **Debe tener un frontend que permita hacer todas las operaciones de la API (este frontend puede ser individual o estar integrado con el resto de frontends).**
 
@@ -18,39 +18,39 @@ Hemos creado un frontend común para el proyecto, disponible en http://coffaine.
 
 3. **Debe estar desplegado en la nube y ser accesible en una URL.**
 
-Este microservicio puede accederse mediante la siguiente URL: http://coffaine-sales.herokuapp.com/. Para el despliegue se ha utilizado Heroku usando una imagen Docker del microservicio.
+Este microservicio puede accederse mediante la siguiente URL: https://coffaine-products.herokuapp.com. Para el despliegue se ha utilizado Heroku usando una imagen Docker del microservicio.
 
 4. **La API que gestione el recurso también debe ser accesible en una dirección bien versionada.**
 
 Para acceder a la API debe añadirse lo siguiente a la URL anterior: /api/v1/[nombre del recurso].
 
-Por ejemplo: http://coffaine-sales.herokuapp.com/api/v1/history devuelve el historial de compras de un usuario dado.
+Por ejemplo: https://coffaine-products.herokuapp.com/api/v1/products devuelve el catálogo de productos.
 
 5. **Se debe tener una documentación de todas las operaciones de la API incluyendo las posibles peticiones y las respuestas recibidas.**
 
-Se ha documentado el API del microservicio usando Swagger. Puede consultarse aquí: http://coffaine-sales.herokuapp.com/api-docs
+Se ha documentado el API del microservicio usando Swagger. Puede consultarse aquí: https://coffaine-products.herokuapp.com/api-docs
 
 6. **Debe tener persistencia utilizando MongoDB**
 
-El microservicio usa MongoDB para la persistencia de datos. Usamos el ORM Mongoose para acceder a la misma. Los detalles de conexión a la misma están en variables de entorno. Para producción, estamos usando MongoDB Atlas para montar un pequeño cluster para la persistencia de los datos y aumentar la disponibilidad de los mismos. Incluso en la integración continua, instalamos antes de ejecutar los test MongoDB para hacer pruebas de integración. Esto último se puede observar en https://github.com/Proyecto-FIS/sales/blob/main/.github/workflows/test.yml
+El microservicio usa MongoDB para la persistencia de datos. Usamos el ORM Mongoose para acceder a la misma. Los detalles de conexión a la misma están en variables de entorno. Para producción, estamos usando MongoDB Atlas para montar un pequeño cluster para la persistencia de los datos y aumentar la disponibilidad de los mismos. Incluso en la integración continua, instalamos antes de ejecutar los test MongoDB para hacer pruebas de integración. Esto último se puede observar en https://github.com/Proyecto-FIS/products/blob/main/.github/workflows/test.yml
 
 7. **Utilizar gestión del código fuente y mecanismos de integración continua: El código debe estar subido a un repositorio de Github siguiendo Github flow; el código debe compilarse y probarse automáticamente usando Travis.ci en cada commit**
 
-Para gestionar el código fuente, usamos git y GitHub para el almacenamiento del código en la nube. La URL del repositorio es la siguiente: https://github.com/Proyecto-FIS/sales, y estamos usando GitHub Actions para montar el sistema de integración continua, donde ejecutamos los test previos a la aceptación de cualquier Pull Request, y además tenemos automatizado el despliegue en Heroku. Se puede observar esto en la siguiente carpeta: https://github.com/Proyecto-FIS/sales/tree/main/.github/workflows
+Para gestionar el código fuente, usamos git y GitHub para el almacenamiento del código en la nube. La URL del repositorio es la siguiente: https://github.com/Proyecto-FIS/products, y estamos usando GitHub Actions para montar el sistema de integración continua, donde ejecutamos los test previos a la aceptación de cualquier Pull Request, y además tenemos automatizado el despliegue en Heroku. Se puede observar esto en la siguiente carpeta: https://github.com/Proyecto-FIS/products/tree/main/.github/workflows
 
 Como prácticas de gestión de ramas, usamos GitHub flow. Tenemos habilitada protección a la rama main, siendo necesario realizar un Pull Request con la revisión positiva del código por algún miembro del equipo para hacer fusiones en la misma.
 
 8. **Debe haber definida una imagen Docker del proyecto**
 
-La imagen Docker del microservicio está disponible aquí: https://github.com/Proyecto-FIS/sales/blob/main/Dockerfile
+La imagen Docker del microservicio está disponible aquí: https://github.com/Proyecto-FIS/products/blob/main/Dockerfile
 
 9. **Debe haber pruebas unitarias implementadas en Javascript para el código del backend utilizando Jest (el usado en los ejercicios) o Mocha  y  Chai  o  similar. Como norma general debe haber tests para todas las funciones no triviales de la aplicación. Probando tanto escenarios positivos como negativos.**
 
-Para los test, hemos utilizado Jest como test runner, y Supertest para los test de integración y end-to-end. Los test están disponibles aquí: https://github.com/Proyecto-FIS/sales/tree/main/test. Como se puede observar en estos test, se prueban tanto escenarios positivos como negativos, a fin de que los test aporten utilidad a largo plazo.
+Para los test, hemos utilizado Jest como test runner, y Supertest para los test de integración y end-to-end. Los test están disponibles aquí: https://github.com/Proyecto-FIS/products/tree/main/test. Como se puede observar en estos test, se prueban tanto escenarios positivos como negativos, a fin de que los test aporten utilidad a largo plazo.
 
 10. **Debe haber pruebas de integración con la base de datos.**
 
-En este enlace (https://github.com/Proyecto-FIS/sales/tree/main/test/integration) se pueden ver los test de integración con la base de datos.
+En este enlace (https://github.com/Proyecto-FIS/products/tree/main/test/integration) se pueden ver los test de integración con la base de datos.
 
 11. **Debe tener un mecanismo de autenticación en la API**
 
@@ -70,7 +70,7 @@ Las llamadas a la API, Redux y el LocalStorage son mockeadas. Además, no solo c
 
 3. **Consumo de algún API externa (distinta de las de los grupos de práctica).**
 
-Como este microservicio trata de realizar pagos en la aplicación, hemos consumido el API de Stripe mediante el uso de su SDK para realizar los pagos online, facilitando el cumplimiento de la legislación vigente en este aspecto. El consumo del API se puede observar en las rutas "payment" y "subscription" (https://github.com/Proyecto-FIS/sales/blob/payment/source/routes/)
+La integración con una API externa se ha desarrollado en la funcionalidad de subir las imágenes de productos, para este caso se ha integrado con la API de Amazon S3, se puede observar en el metodo uploadImage del controlador (https://github.com/Proyecto-FIS/products/blob/main/source/routes/ProductController.js) 
 
 4. **Uso de redux como forma de gestionar el estado de los componentes de React en el frontend.**
 
@@ -86,11 +86,11 @@ En el ejemplo anterior, se pueden observar los validadores usados en cada uno de
 
 6. **Uso de mongoose para validar los objetos antes de almacenarlos en la base de datos.**
 
-Si miramos los ficheros de modelos del microservicio (https://github.com/Proyecto-FIS/sales/tree/main/source/models) los campos de cada modelo presentan validación de datos en su definición.
+Si miramos los ficheros de modelos del microservicio (https://github.com/Proyecto-FIS/products/blob/main/source/models/Product.js) los campos de cada modelo presentan validación de datos en su definición.
 
 7. **Tener el API REST documentado con swagger.**
 
-Puede consultarse aquí: http://coffaine-sales.herokuapp.com/api-docs
+Puede consultarse aquí: https://coffaine-products.herokuapp.com/api-docs
 
 8. **Implementación de un mecanismo de autenticación más completo.**
 
@@ -116,7 +116,7 @@ Hemos creado un frontend común para el proyecto, disponible en http://coffaine.
 
 3. **Realizar pruebas de integración automatizadas con los otros microservicios utilizando el sistema de integración continua.**
 
-En las pruebas end-to-end (https://github.com/Proyecto-FIS/sales/tree/main/test/e2e) las rutas que hacen uso de otros microservicios necesitan que los microservicios pertinentes estén arrancados en producción y funcionen adecuadamente. En caso contrario, los test fallarán. Este tipo de test nos ha ayudado mucho para saber cuándo ha habido cambios en la API de algún microservicio que ha afectado a la funcionalidad del nuestro.
+En las pruebas end-to-end (https://github.com/Proyecto-FIS/products/tree/main/test/e2e) las rutas que hacen uso de otros microservicios necesitan que los microservicios pertinentes estén arrancados en producción y funcionen adecuadamente. En caso contrario, los test fallarán. Este tipo de test nos ha ayudado mucho para saber cuándo ha habido cambios en la API de algún microservicio que ha afectado a la funcionalidad del nuestro.
 
 4. **Uso de Kubernetes para el despliegue completo de todos los microservicios.**
 
