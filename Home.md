@@ -108,7 +108,7 @@ Para este caso se especificarán las tareas realizadas por esta pareja para logr
 
 1. **Implementación del patrón "circuit breaker" en las comunicaciones con otros servicios.**
 
-Hemos usado HystrixJS para implementar el patrón Circuit Breaker, usado en las comunicaciones con otros microservicios y con la API de Stripe. Además, hemos implementado el Dashboard de Hystrix para monitorizar los flujos de paquetes entre nuestro microservicio y el resto de servicios: http://coffaine-sales.herokuapp.com/hystrix/
+Hemos usado HystrixJS para implementar el patrón Circuit Breaker, usado en las comunicaciones con otros microservicios y con la API de Stripe. Además, hemos implementado el Dashboard de Hystrix para monitorizar los flujos de paquetes entre nuestro microservicio y el resto de servicios: http://coffaine-products.herokuapp.com/hystrix/
 
 2. **Tener un front end común que integre los frontends de cada uno de los microservicios.**
 
