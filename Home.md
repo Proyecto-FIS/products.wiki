@@ -37,6 +37,7 @@ El microservicio usa MongoDB para la persistencia de datos. Usamos el ORM Mongoo
 7. **Utilizar gestión del código fuente y mecanismos de integración continua: El código debe estar subido a un repositorio de Github siguiendo Github flow; el código debe compilarse y probarse automáticamente usando Travis.ci en cada commit**
 
 Para gestionar el código fuente, usamos git y GitHub para el almacenamiento del código en la nube. La URL del repositorio es la siguiente: https://github.com/Proyecto-FIS/products, y estamos usando GitHub Actions para montar el sistema de integración continua, donde ejecutamos los test previos a la aceptación de cualquier Pull Request, y además tenemos automatizado el despliegue en Heroku. Se puede observar esto en la siguiente carpeta: https://github.com/Proyecto-FIS/products/tree/main/.github/workflows
+Contamos con buenas prácticas en el código como se puede observar con la estrucutura de proyecto y modularización de código. Además las rama main está protegida por Pull request y el sistema de integración continua sólo despliega si los test del actions son satisfactorios.
 
 Como prácticas de gestión de ramas, usamos GitHub flow. Tenemos habilitada protección a la rama main, siendo necesario realizar un Pull Request con la revisión positiva del código por algún miembro del equipo para hacer fusiones en la misma.
 
@@ -144,6 +145,6 @@ Y un detalle de las actividades realizadas aquí: https://clockify.me/shared/5ff
 
 ### Andrés Pérez Domínguez
 
-Se puede observar el reporte aquí: 
+Se puede observar el reporte aquí: https://clockify.me/shared/6000c20665e16a4b90d1eea0
 
-Y un detalle de las actividades realizadas aquí: 
+Y un detalle de las actividades realizadas aquí: https://clockify.me/shared/6000c24365e16a4b90d1eea1
